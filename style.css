@@ -1,0 +1,24 @@
+body {margin:0; background:#f3f5fa; color:#18263f; font:17px Arial,sans-serif}
+main {max-width:1160px; margin:auto; padding:28px}
+nav {display:flex; gap:6px; flex-wrap:wrap}
+button {border:0; padding:11px 17px; border-radius:8px; background:#315ac3; color:white; font:inherit; cursor:pointer}
+nav button {background:transparent; color:#47546b}
+.active, button:hover {background:#213f91; color:white}
+h1 {margin:26px 0 20px; font-size:34px}
+.grid {display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+.products {grid-template-columns:repeat(4,1fr); align-items:start}
+article {background:white; border:1px solid #dae1ed; border-radius:14px; padding:22px}
+.avatar {display:inline-block; padding:14px; border-radius:50%; color:#274eaa; background:#e2ebff; font-weight:bold; margin-bottom:18px}
+article:nth-child(2) .avatar {background:#d2f3ec; color:#166554}
+article:nth-child(3) .avatar {background:#ffe5d4; color:#983f12}
+h2 {font-size:23px; margin:0 0 16px}
+p {margin:9px 0; line-height:1.4; color:#47546b}
+strong {display:block; font-size:25px; margin-top:20px}
+.yes,.no {color:#137358; margin-bottom:18px}
+.no {color:#b33737}
+section {padding-top:15px; border-top:1px solid #dfe5ef}
+section + section {margin-top:16px}
+b {color:#315ac3}
+h3 {margin:8px 0 0}
+@media(max-width:1000px){.grid {grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.grid {grid-template-columns:1fr} main {padding:14px} nav button {padding:10px 7px; font-size:15px}}
